@@ -11,7 +11,7 @@
 #   - board: nice_nano_v2
 #     shield: reviung41
 #
-
+# Test compile
 include:
   - board: nice_nano_v2
     shield: klor_left
